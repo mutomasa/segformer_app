@@ -18,7 +18,7 @@ warnings.filterwarnings('ignore')
 # Import custom modules
 from segformer_model import SegFormerModel
 from image_processor import ImageProcessor
-from visualization_manager import VisualizationManager
+from clap_app.visualization_manager import VisualizationManager
 from debug_manager import DebugManager
 
 # Page configuration
